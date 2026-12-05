@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From Cloud to DevOps</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-t="cl">
+<svg width="0" height="0" style="position:absolute"><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></svg>
+<div id="stage"><canvas id="bg" width="1920" height="1080"></canvas>
+<section class="s" data-t="cl"><p class="tag">Understanding the Technologies Powering Modern IT</p><h1>From Cloud<br>to DevOps</h1><p class="sub">Cloud provides the infrastructure. DevOps brings automation, collaboration and continuous delivery on top of it.</p></section>
+
+<section class="s" data-t="cl"><h2>You Already Use the Cloud</h2>
+<div class="cards big" data-c="Streaming video|Netflix, YouTube;Photo backup|Google Photos;Messaging apps|WhatsApp, Telegram;Online classes|Zoom, Google Meet;Music streaming|Spotify, Anghami;Online shopping|Amazon, Jumia"></div><p class="sub">Ask the room: where do your phone photos go when you back them up?</p></section>
+
+<section class="s" data-t="cl" data-scene="crowd"><h2>5,000 Students, One Website</h2>
+<div class="cards big" data-c="The rush|5,000 students all click Apply in the same minute. One server: too busy!;Option A: Buy more servers|Weeks to arrive, expensive, and unused after the rush;Option B: Use the cloud|Add servers in minutes and pay only while you need them"></div><div class="scene"></div><p class="sub">Ask the room: what would you do before registration day?</p></section>
+
+<section class="s" data-t="cl" data-scene="where"><h2>So, Where Is the Cloud?</h2>
+<div class="cards" data-c="You|Phone or laptop;Internet|The connection to the provider;Data center|Rows and rows of real computers"></div><div class="scene"></div><p class="sub">Real computers in huge, secure buildings, run by providers like Amazon, Google and Microsoft. You rent what you need, when you need it.</p></section>
+
+<section class="s" data-t="cl"><h2>What Is Cloud Computing?</h2>
+<div class="cols"><div><div class="cards flow" data-c="Traditional IT|Big upfront purchase, weeks to get servers;Data centers|Huge secure buildings run by Amazon, Google, Microsoft;Cloud|Rent what you need: minutes to launch, pay as you go"></div><p class="sub">On-demand delivery of IT resources over the internet, with pay-as-you-go pricing. Like electricity: you pay for what you use.</p></div>
+<figure><img src="assets/ref/on-prem-vs-cloud.png" alt="On-premises versus all-in-cloud"><figcaption>Reference: AWS Academy cost-comparison example (vendor figures)</figcaption></figure></div></section>
+
+<section class="s" data-t="cl"><h2>Six Advantages of the Cloud</h2><div class="cards big" data-c="Variable expense|Pay only for what you use;Economies of scale|Lower prices from shared usage;Stop guessing capacity|Scale up or down in minutes;Speed and agility|Resources in minutes, not weeks;No data center chores|Focus on apps, not hardware;Go global in minutes|Reach users worldwide quickly"></div></section>
+
+<section class="s" data-t="cl" data-scene="models"><h2>Cloud Service Models</h2><div class="cols"><div class="scene"></div><figure><img src="assets/ref/service-models.png" alt="Cloud service models"><figcaption>Reference: AWS Academy</figcaption></figure></div></section>
+
+<section class="s" data-t="cl"><h2>Three Ways to Use the Cloud</h2>
+<div class="cards big" data-c="Cloud|All applications run in the provider's data centers. Example: a startup built fully in the cloud;Hybrid|Cloud and your own data center, connected together. Example: a bank keeps records in-house and runs apps in the cloud;On-premises|Everything runs in your own data center (a private cloud). Example: an organization with strict rules to keep data inside"></div>
+<div class="cards big" data-c="Amazon|Amazon Web Services (AWS), our main example;Microsoft|Microsoft Azure;Google|Google Cloud (GCP)"></div>
+<p class="sub">Ask the room: would a hospital put all patient data in the cloud?</p></section>
+
+<section class="s" data-t="cl"><h2>Traditional IT vs. Cloud</h2><table><tr><th></th><th>Traditional IT</th><th class="c">Cloud computing</th></tr>
+<tr><td>Cost</td><td>Big upfront purchase</td><td>Pay as you go</td></tr><tr><td>Speed</td><td>Weeks to get new servers</td><td>Minutes to launch</td></tr>
+<tr><td>Capacity</td><td>Guess how much you need</td><td>Scale up or down on demand</td></tr><tr><td>Upkeep</td><td>You run the data center</td><td>The provider runs it</td></tr></table></section>
+
+<section class="s" data-t="cl" data-scene="fund"><h2>Cloud Engineering Fundamentals</h2><div class="cols"><div class="scene"></div><figure><img src="assets/ref/aws-categories.png" alt="Categories of AWS services"><figcaption>Reference: AWS Academy, categories of AWS services</figcaption></figure></div></section>
+
+<section class="s" data-t="cl" data-scene="elast"><h2>Elasticity: Grow and Shrink</h2>
+<div class="cards" data-c="1. Traffic grows|The website gets busy;2. Monitoring notices|Alarms are raised;3. Servers added|Added automatically;4. Load is shared|Every student is served"></div><div class="scene"></div>
+</section>
+
+<section class="s" data-t="cl" data-scene="zones"><h2>Never Put Everything in One Place</h2>
+<div class="cards big" data-c="Region|A geographic area (example: London) with two or more zones;Availability Zone|One or more isolated data centers inside a Region;Edge location|Keeps copies of popular content close to users"></div><div class="scene"></div>
+<p class="sub">Ask the room: why not put all our servers in one data center?</p></section>
+
+<section class="s" data-t="cl"><h2>The Shared Responsibility Model</h2>
+<div class="cards big" data-c="You: security IN the cloud|Your data and encryption, who can access (IAM), OS, network and firewall settings, your applications;Provider: security OF the cloud|Physical data centers, servers and hardware, regions, zones and edge network, core service software"></div><div class="stack"><div class="ly you">YOU: your data and encryption</div><div class="ly you">YOU: access (IAM), OS, network and firewall settings</div><div class="ly you">YOU: your applications</div><div class="ly prov">PROVIDER: core service software</div><div class="ly prov">PROVIDER: regions, zones and edge network</div><div class="ly prov">PROVIDER: servers, hardware and physical data centers</div></div><p class="sub">Quick check: who guards the physical data center, you or the provider?</p></section>
+
+<section class="s" data-t="cl" data-scene="arch"><h2>Building the University Website</h2><div class="scene"></div></section>
+
+<section class="s" data-t="cl" data-scene="reqflow"><h2>Follow One Request, Step by Step</h2><div class="scene"></div></section>
+
+<section class="s" data-t="cl"><h2>Cloud Economics and Billing</h2>
+<div class="cards big" data-c="Compute|Pay for running time, by the hour or second;Storage|Pay per GB stored;Data transfer out|Outbound traffic is charged, inbound is usually free"></div><div class="cards big" data-c="AWS Free Tier|Try services at no cost, within limits;AWS Pricing Calculator|Estimate the cost before you build;Billing and Cost Management|Track what you spend"></div></section>
+
+<section class="s" data-t="cl"><h2>The Cloud Computing Track</h2>
+<div class="cards" data-c="1. Understand|Cloud concepts, pricing and billing, global infrastructure;2. Build|Networking, compute, storage, databases;3. Operate|Cloud security, architecture design, scaling and monitoring;4. Practice|Hands-on labs, real cloud services, certification prep"></div><p class="sub">Built for beginners: start from zero, learn by doing, and prepare for the AWS Certified Cloud Practitioner exam.</p></section>
+
+<section class="s" data-t="cl"><h2>Careers in the Cloud</h2><div class="cards" data-c="Cloud Engineer|Builds and manages cloud infrastructure;Solutions Architect|Designs cloud solutions that fit business needs;DevOps Engineer|Automates building, testing, and releasing software;Site Reliability Engineer|Keeps systems fast, stable, and always available"></div><p class="sub">Most companies are moving to the cloud, so these skills are in demand.</p></section>
+
+<section class="s recap" data-t="cl"><h2>Cloud Recap</h2>
+<div class="cards big" data-c="Renting|The cloud means renting computing power over the internet, and paying for what you use;Same blocks|Every app uses compute, storage, database and network;On demand|The cloud grows on demand, stays available, and security is shared"></div></section>
+
+<section class="s" data-t="bo" data-scene="trans"><div class="scene"></div></section>
+
+<section class="s" data-t="dv"><h2>Why DevOps?</h2>
+<div class="cards big" data-c="Before DevOps|Developers write code and hand it over to operations. Releases are slow, and people blame each other when things break;With DevOps|One shared team builds, ships and runs the app. Small changes go out often and safely;The result|Faster releases, fewer surprises, and quicker fixes"></div><p class="sub">Ask the room: who gets the phone call when a website goes down at 2 AM?</p></section>
+
+<section class="s fat" data-t="dv"><h2>What is DevOps?</h2><div class="cards big" data-c="Culture|Development and Operations share ownership of delivery and reliability;Practices|Automation, CI/CD, Infrastructure as Code, continuous improvement;Tools|Git, Docker, Kubernetes, Terraform, Ansible, Prometheus, Grafana"></div><div class="cards" data-c="Collaboration|Break down silos;Automation|Remove manual steps;Feedback|Learn from production;Reliability|Ship faster, safely"></div></section>
+
+<section class="s" data-t="dv"><h2>DevOps Culture and Practices</h2>
+<div class="cards big" data-c="Shared ownership|The team that builds the app also helps run it;No blame|When something breaks, fix the process, not the person;Small releases|Many small changes are safer than one big one"></div><div class="cards big" data-c="Automate|If a person does a step twice, a script should do it;Version control|Every change is saved, reviewed and reversible;Monitor and learn|Watch the system and use what you learn to improve"></div><p class="sub">Quick check: why is one big release riskier than ten small ones?</p></section>
+
+<section class="s" data-t="dv" data-scene="loop"><h2>The DevOps Infinity Loop</h2><div class="scene"></div></section>
+<section class="s" data-t="dv" data-scene="git"><h2>Git and Version Control</h2><div class="scene"></div></section>
+<section class="s" data-t="dv" data-scene="cicd"><h2>CI/CD Pipeline</h2><div class="scene"></div></section>
+<section class="s" data-t="dv"><h2>What Is a Container?</h2>
+<div class="cards big" data-c="The problem|It works on my laptop, but not on the server;The container|Packs the app with everything it needs, so it runs the same everywhere;Think of it as|A shipping container: the same box fits any ship or truck"></div><div class="cards big" data-c="Docker|Builds and runs containers;Kubernetes|Runs many containers and restarts the ones that fail"></div><p class="sub">Quick check: why do teams put their apps in containers?</p></section>
+
+<section class="s" data-t="dv" data-scene="cont"><h2>Docker and Kubernetes</h2><div class="scene"></div></section>
+<section class="s" data-t="dv"><h2>Terraform vs. Ansible</h2>
+<div class="cards big" data-c="Terraform|Builds the servers, networks and databases. You describe what you want in code and it creates it. Think: build the house;Ansible|Sets up what runs on the servers: installs software and changes settings. Think: furnish the house"></div><div class="cards big" data-c="Infrastructure as Code|Both keep the setup in files, so it can be reviewed, repeated and tracked in Git"></div><p class="sub">Ask the room: why is a file better than clicking in a console fifty times?</p></section>
+
+<section class="s" data-t="dv" data-scene="iac"><h2>Infrastructure as Code: Terraform and Ansible</h2><div class="scene"></div></section>
+<section class="s" data-t="dv"><h2>Three Pillars of Observability</h2>
+<div class="cards big" data-c="Metrics|Numbers over time, like CPU use or requests per second;Logs|Messages the app writes about what happened;Traces|The path of one request through every part of the system"></div><div class="cards big" data-c="Prometheus|Collects and stores metrics;Grafana|Draws dashboards and sends alerts from them;Alerts|Tell the team before users complain"></div><p class="sub">Quick check: which pillar shows that CPU is at 94%?</p></section>
+
+<section class="s" data-t="dv" data-scene="mon"><h2>Monitoring and Observability</h2><div class="scene"></div></section>
+
+<section class="s" data-t="dv"><h2>DevOps Career Opportunities</h2><div class="cards" data-c="DevOps Engineer|Automates build, test and delivery;Site Reliability Engineer|Applies software engineering to reliability;Platform Engineer|Builds internal platforms for developers;Release Engineer|Coordinates and manages releases;CI/CD Engineer|Designs and maintains pipelines"></div></section>
+
+<section class="s" data-t="dv"><h2>The DevOps Track</h2>
+<div class="cards" data-c="1. Understand|DevOps culture, the delivery lifecycle and Linux basics;2. Build|Git, CI/CD pipelines and Docker;3. Automate|Terraform, Ansible and Kubernetes basics;4. Operate|Monitoring with Prometheus and Grafana, and handling incidents"></div><p class="sub">Built for beginners: start from zero and learn by doing in hands-on labs. Cloud skills make DevOps much easier, so many students take both.</p></section>
+
+<section class="s recap" data-t="dv"><h2>DevOps Recap</h2>
+<div class="cards big" data-c="Together|DevOps joins developers and operations to ship software faster and safer;Automate|Git, CI/CD, containers and infrastructure as code replace manual steps;Watch|Monitoring shows how the system behaves, so we can improve it"></div></section>
+
+<section class="s" data-t="bo"><h2>Two Tracks, One Ecosystem</h2><div class="cols"><table><tr><th></th><th class="c">Cloud Engineering</th><th class="d">DevOps Engineering</th></tr>
+<tr><td>Focus</td><td>Design and operate infrastructure</td><td>Automate building, testing, delivering and operating software</td></tr>
+<tr><td>Tools</td><td>AWS / Azure / GCP, VPC, EC2, RDS, IAM</td><td>Git, CI/CD, Docker, Kubernetes, Terraform, Ansible, Prometheus</td></tr>
+<tr><td>Independent?</td><td>Cloud work exists without DevOps</td><td>DevOps also runs on-premises</td></tr></table>
+<div class="venn"><div class="vc">Cloud</div><div class="vd">DevOps</div><b>IaC · automation · monitoring</b></div></div></section>
+
+<section class="s" data-t="bo" data-scene="journey"><h2>The Complete Journey</h2><div class="scene"></div></section>
+
+<section class="s recap" data-t="bo"><h2>Questions</h2>
+<div class="cards big" data-c="Cloud 1|Which building block keeps uploaded photos?;Cloud 2|What lets a website handle 5,000 students at once?;Cloud 3|Who secures the physical data center?"></div>
+<div class="cards big" data-c="DevOps 1|What does a container pack together?;DevOps 2|Which tool builds servers from code, Terraform or Ansible?;DevOps 3|Which pillar shows numbers over time?"></div>
+<p class="sub">Anything else? Ask us now, or find us after the session.</p></section>
+
+<section class="s end thanks" data-t="bo"><h1>Thank You</h1><p class="sub">Want more details? Ask us after the session or get in touch.</p>
+<div class="contacts"><div class="k"><h3>Filopateer Shaker</h3><p class="ph">01212625942</p><p class="li">linkedin.com/in/filopateer-shaker</p></div><div class="k"><h3>Youssef Ahmed</h3><p class="ph">01212056856</p><p class="li">linkedin.com/in/youssef-ahmed-usef1</p></div></div></section>
+
+<footer id="logos"><img src="assets/logos/icpc.jpg" alt="Higher Technological Institute ICPC" width="51" height="56"><img src="assets/logos/ASI-HTI.jpeg" alt="ASI-HTI" width="55" height="56"><img src="assets/logos/cyber-crew.jpg" alt="Cyber Crew" width="56" height="56"></footer>
+</div>
+<div id="bar"><i></i></div>
+<nav id="hud"><button id="prev" aria-label="Previous">‹</button><span id="num"></span><button id="next" aria-label="Next">›</button><button id="fs" aria-label="Fullscreen">⛶</button></nav>
+<script src="js/app.js"></script></body></html>
